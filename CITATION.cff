@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If this software supports your work, please cite the repository release."
+title: "GRACE-MLLM Urban Perception"
+type: software
+authors:
+  - name: "Yuelin Yan"
+version: 0.1.0
+date-released: 2026-07-10
+license: MIT
+repository-code: "https://github.com/yanyuelin721/grace-mllm-urban-perception"
+url: "https://github.com/yanyuelin721/grace-mllm-urban-perception"
+abstract: >-
+  Code for rubric-guided MLLM streetscape perception scoring and Gated
+  Residual Anchor Calibration with Evidence Guidance (GRACE).
+keywords:
+  - urban perception
+  - street-view imagery
+  - multimodal large language models
+  - human anchors
+  - calibration
